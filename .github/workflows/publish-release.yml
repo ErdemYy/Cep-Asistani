@@ -29,6 +29,15 @@ jobs:
             exit 0
           fi
 
+      - name: Wait until the scheduled publication time
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" != "workflow_dispatch" && "$(date -u +%s)" -lt "$(date -u -d '2026-12-16T06:00:00Z' +%s)" ]]; then
+            echo "The two-day hold is still active. The next hourly run will retry."
+            exit 0
+          fi
+
       - name: Publish the staged application
         shell: bash
         run: |
