@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="UTF-8"><style>
+html,body{margin:0;background:transparent} #art{position:relative;width:1024px;height:1024px;overflow:hidden}
+#tile{position:absolute;inset:52px;border-radius:226px;background:radial-gradient(ellipse at 40% 31%,#e8d9c7,#b7ab9b 100%);box-shadow:0 16px 24px #2520164d,inset 0 0 0 3px #ffffff44}
+canvas{position:absolute;inset:0;width:1024px;height:1024px}
+</style></head><body><div id="art"><div id="tile"></div><canvas></canvas></div>
+<script type="module">
+import {createStage} from '/src/engine/studio.ts';
+const stage=createStage(document.querySelector('canvas'),'icon','ultra');
+stage.size(1024,1024);stage.draw();
+window.iconReady=true;
+</script></body></html>

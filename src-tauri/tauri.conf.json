@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Cep Asistanı",
+  "version": "1.0.0",
+  "identifier": "com.cepasistani.piko",
+  "build": {
+    "beforeDevCommand": "npm run dev -- --port 1420 --strictPort",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "security": { "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost" },
+    "windows": [
+      { "label": "main", "title": "Cep Asistanı", "width": 1240, "height": 820, "minWidth": 740, "minHeight": 560, "center": true, "visible": false },
+      { "label": "companion", "title": "Piko", "url": "index.html?companion", "width": 230, "height": 275, "visible": false, "transparent": true, "decorations": false, "shadow": false, "resizable": false, "skipTaskbar": true, "alwaysOnTop": true, "focus": false }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/32.png", "icons/128.png", "icons/256.png"],
+    "windows": { "nsis": { "displayLanguageSelector": false, "languages": ["Turkish", "English"], "installerIcon": "icons/icon.ico" } }
+  }
+}

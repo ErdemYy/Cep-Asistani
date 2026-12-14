@@ -1,0 +1,10 @@
+{
+  "name":"Piko", "body":"#e9e4da", "eyes":"#79ffdb", "accessory":"none", "size":"small",
+  "personality":"calm", "profile":"daily", "motion":45, "curiosity":55, "messages":20,
+  "sleep":true, "mouse":true, "wander":true, "automatic":true, "celebrations":true,
+  "visible":true, "top":true, "clickThrough":false, "monitor":"", "startPosition":"remember", "edge":true,
+  "language":"tr", "theme":"light", "sound":true, "volume":18, "alertVolume":25, "quality":"balanced",
+  "fps":"auto", "reduced":false, "brightness":85, "autostart":false, "closeToTray":true,
+  "globalShortcut":false, "system":false, "idleDetection":false, "alerts":true, "workMinutes":25, "breakMinutes":5,
+  "onboarded":false
+}
