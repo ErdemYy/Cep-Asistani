@@ -4,6 +4,31 @@
 
 Cep Asistanı, Windows masaüstünde yaşayan Piko adlı çevrimdışı bir robot ve üretkenlik uygulamasıdır. Piko’yu çift tıklayarak kontrol merkezini aç, sağ tıklayarak hızlı işlemleri kullan veya sürükleyerek yerini değiştir. Pencereyi kapattığında uygulama varsayılan olarak sistem tepsisinde kalır. Tepsi menüsünden **Tamamen çık** seçeneğine ulaşabilirsin.
 
+![Piko masaüstü arkadaşı](Release/screenshots/masaustu.png)
+
+## Ürün görünümü
+
+Cep Asistanı, sıcak seramik ve grafit cam malzemeleriyle tasarlanmış canlı bir 3B karakteri profesyonel bir kontrol merkeziyle birleştirir. Aşağıdaki ekran görüntüleri gerçek Windows release uygulamasından alınmıştır.
+
+<table>
+  <tr>
+    <td width="50%"><img src="Release/screenshots/kontrol-merkezi.png" alt="Cep Asistanı kontrol merkezi ana sayfası"></td>
+    <td width="50%"><img src="Release/screenshots/karakter.png" alt="Piko karakter kişiselleştirme ekranı"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Kontrol merkezi</sub></td>
+    <td align="center"><sub>Karakter ve materyal kişiselleştirme</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="Release/screenshots/animasyon-studyosu.png" alt="Piko animasyon stüdyosu"></td>
+    <td width="50%"><img src="Release/screenshots/odak.png" alt="Cep Asistanı odak zamanlayıcısı"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Animasyon stüdyosu</sub></td>
+    <td align="center"><sub>Odaklanma ve Pomodoro zamanlayıcısı</sub></td>
+  </tr>
+</table>
+
 ## Çalıştırma
 
 Windows masaüstündeki **Cep Asistanı** kısayolunu veya `Release/cep-asistani.exe` dosyasını aç. Uygulama 64 bit Windows 11 ve Microsoft Edge WebView2 Evergreen Runtime için hazırlandı. Canlı karakter WebGL 2 kullanır. Uygulamanın verileri yerel uygulama veri dizininde `com.cepasistani.piko/state-v1.json` altında saklanır. Ayarlar sayfasından JSON çıktısı alabilirsin. Hatırlatmalar uygulama veya tepsi süreci çalışırken teslim edilir.
